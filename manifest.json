@@ -1,0 +1,17 @@
+{
+  "name": "N6031G Takeoff Calculator",
+  "short_name": "N6031G Calc",
+  "description": "Cessna 150 Weight & Balance and Takeoff Performance Calculator",
+  "start_url": "/N6031G-calc/",
+  "scope": "/N6031G-calc/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f2f5",
+  "theme_color": "#f0f2f5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
